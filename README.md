@@ -6,7 +6,7 @@
 
 [![License](https://img.shields.io/badge/License-MIT-3B82F6?style=for-the-badge)](./LICENSE)
 [![Skills](https://img.shields.io/badge/Skills-23-10B981?style=for-the-badge)](#-skills)
-[![Prompts](https://img.shields.io/badge/Prompts-1-F59E0B?style=for-the-badge)](#-prompts-自研)
+[![Prompts](https://img.shields.io/badge/Prompts-2-F59E0B?style=for-the-badge)](#-prompts)
 [![MCP](https://img.shields.io/badge/MCP-1-8B5CF6?style=for-the-badge)](#-mcp)
 
 ![Agent Skills](https://img.shields.io/badge/Agent_Skills-Standard-D97706?style=flat-square)
@@ -32,7 +32,7 @@
 | 分类 | 数量 | 说明 |
 |---|---|---|
 | [Skills](#-skills) | 23 | 20 个第三方收藏（标注上游来源）+ 3 个自研工作流 |
-| [Prompts（自研）](#-prompts-自研) | 1 | 自己写的深度研究命令 |
+| [Prompts](#-prompts) | 2 | 1 个自研（深度研究命令）+ 1 个收藏（卡兹克的人生意义设计师） |
 | [MCP](#-mcp) | 1 | MCP 服务器配置配方与使用笔记 |
 
 ---
@@ -100,11 +100,14 @@ cp -r /tmp/johnson-skills/skills/* ~/.agents/skills/
 
 ---
 
-## ✍️ Prompts（自研）
+## ✍️ Prompts
 
-| 名字 | 一句话 |
-|---|---|
-| 📜 [**deep-research**](./prompts/deep-research.md) | 横纵分析法深度研究报告：纵向追发展史、横向比竞品，1~3 万字长文。原本是 ZCode 的 `/deep-research` 命令 |
+| 名字 | 一句话 | 来源 |
+|---|---|---|
+| 📜 [**deep-research**](./prompts/deep-research.md) | 横纵分析法深度研究报告：纵向追发展史、横向比竞品，1~3 万字长文。原本是 ZCode 的 `/deep-research` 命令 | 自研 |
+| 🧭 [**life-meaning-design**](./prompts/life-meaning-design.md) | 人生意义设计师：斯坦福《人生意义设计课》四阶段多轮对话，产出 5000~7000 字《个人意义设计手册》 | [数字生命卡兹克 · 公众号](https://mp.weixin.qq.com/s/d-MoIMsMdxtR9qw3dn-8sg) |
+
+> 收藏的 prompt 版权归原作者所有，本仓库仅作个人备份，如原作者有异议可联系移除。
 
 ---
 
@@ -132,6 +135,10 @@ cp -r ~/.agents/skills/<skill-name> skills/<skill-name>
 
 把文件放进 `prompts/`，在本文件 Prompts 表格加一行。
 
+**新增一个收藏 prompt：**
+
+同样放进 `prompts/`，文件头注明作者、出处与版权，表格「来源」列标原作者和原文链接。
+
 **新增一个 MCP：**
 
 在 `mcp/` 下建 `<名称>.md`，按 [mcp/README.md](./mcp/README.md) 里的模板写。
@@ -140,5 +147,5 @@ cp -r ~/.agents/skills/<skill-name> skills/<skill-name>
 
 ## 📄 许可证
 
-本仓库的自研内容（prompts、后续自研 skill、文档）以 [MIT](./LICENSE) 开源。
-第三方 skill 的许可与版权见各自目录。
+本仓库的自研内容（自研 prompts、自研 skill、文档）以 [MIT](./LICENSE) 开源。
+第三方 skill 与收藏 prompt 的许可与版权归原作者，见各自目录或文件头说明。

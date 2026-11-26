@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Johnson Skills · AI Skill 收藏库</title>
-<meta name="description" content="Johnson 收藏在用的 AI Skill / MCP / Prompt 个人工具箱：20 个收藏+自研 skill、1 个自研 prompt、1 个 MCP 配方，均标注上游来源，可一键恢复。">
+<meta name="description" content="Johnson 收藏在用的 AI Skill / MCP / Prompt 个人工具箱：23 个收藏+自研 skill、2 个 prompt（1 自研 + 1 收藏）、1 个 MCP 配方，均标注上游来源，可一键恢复。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -211,8 +211,8 @@ footer b{color:var(--ink)}
 
 <nav aria-label="页面导航">
   <div class="wrap">
-    <a href="#skills">Skills <span class="count">×21</span></a>
-    <a href="#prompt">Prompt <span class="count">×1</span></a>
+    <a href="#skills">Skills <span class="count">×23</span></a>
+    <a href="#prompt">Prompt <span class="count">×2</span></a>
     <a href="#mcp">MCP <span class="count">×1</span></a>
     <a href="#install">安装方式</a>
     <a href="https://github.com/szwnba/johnson-skills">仓库 ↗</a>
@@ -231,9 +231,9 @@ footer b{color:var(--ink)}
       </div>
       <div class="tally">
         <div><div class="num"><b>23</b></div><div class="lab">SKILL · 收藏+自研</div></div>
-        <div><div class="num">01</div><div class="lab">自研 PROMPT</div></div>
+        <div><div class="num">02</div><div class="lab">PROMPT · 自研+收藏</div></div>
         <div><div class="num">01</div><div class="lab">MCP 配方</div></div>
-        <div><div class="num">09</div><div class="lab">上游来源</div></div>
+        <div><div class="num">10</div><div class="lab">上游来源</div></div>
       </div>
       <div class="fence">---</div>
     </div>
@@ -242,7 +242,7 @@ footer b{color:var(--ink)}
         <div class="bar"><span class="dot"></span>换机器 · 整库恢复</div>
         <div><span class="cmt">$ </span><span class="cmd">git clone https://github.com/szwnba/johnson-skills /tmp/js</span></div>
         <div><span class="cmt">$ </span><span class="cmd">cp -r /tmp/js/skills/* ~/.agents/skills/</span></div>
-        <div><span class="ok">✓ 19 个 skill 一次装回</span></div>
+        <div><span class="ok">✓ 23 个 skill 一次装回</span></div>
       </div>
       <p class="hero-note">每个 skill 都遵循 <a href="https://agentskills.io">Agent Skills</a> 开放标准，40+ Agent 通用。卡片右上角的「复制安装链接」可以直接丢给你的 Agent 说：帮我装这个。</p>
     </div>
@@ -251,7 +251,7 @@ footer b{color:var(--ink)}
   <!-- ── Skills ── -->
   <section id="skills" aria-labelledby="skills-h">
     <div class="sec-head">
-      <h2 id="skills-h">📦 Skills <span class="sub">按来源编目：19 个上游收藏 + 3 个自研工作流</span></h2>
+      <h2 id="skills-h">📦 Skills <span class="sub">按来源编目：20 个上游收藏 + 3 个自研工作流</span></h2>
     </div>
 
     <div class="group">
@@ -439,15 +439,23 @@ footer b{color:var(--ink)}
   <!-- ── Prompt ── -->
   <section id="prompt" aria-labelledby="prompt-h">
     <div class="sec-head">
-      <h2 id="prompt-h">✍️ Prompt <span class="sub">自研 · 本仓库原创</span></h2>
+      <h2 id="prompt-h">✍️ Prompt <span class="sub">1 个自研 + 1 个收藏 · 均标注来源</span></h2>
     </div>
     <div class="wide">
       <div class="glyph">📜</div>
       <div>
         <h3>deep-research</h3>
-        <p>横纵分析法深度研究报告：纵向追发展史、横向比竞品，1~3 万字长文。原本是 ZCode 的 <code style="font-size:12px">/deep-research</code> 命令，与 hv-analysis skill 同源。</p>
+        <p>横纵分析法深度研究报告：纵向追发展史、横向比竞品，1~3 万字长文。原本是 ZCode 的 <code style="font-size:12px">/deep-research</code> 命令，与 hv-analysis skill 同源。<br><span class="chip">自研 · 本仓库原创</span></p>
       </div>
       <a class="chip" style="padding:8px 14px;font-size:12px" href="https://github.com/szwnba/johnson-skills/blob/main/prompts/deep-research.md">查看 Prompt ↗</a>
+    </div>
+    <div class="wide">
+      <div class="glyph">🧭</div>
+      <div>
+        <h3>life-meaning-design</h3>
+        <p>人生意义设计师：斯坦福《人生意义设计课》四阶段多轮对话（6~9 个问题，约 20~30 分钟），产出 5000~7000 字《个人意义设计手册》。<br><span class="chip">收藏 · <a href="https://mp.weixin.qq.com/s/d-MoIMsMdxtR9qw3dn-8sg">数字生命卡兹克 · 公众号原文</a></span></p>
+      </div>
+      <a class="chip" style="padding:8px 14px;font-size:12px" href="https://github.com/szwnba/johnson-skills/blob/main/prompts/life-meaning-design.md">查看 Prompt ↗</a>
     </div>
   </section>
 
@@ -484,14 +492,14 @@ footer b{color:var(--ink)}
       </div>
       <div class="way">
         <div class="tag">方式三 · 新机器整库恢复</div>
-        <div class="body"><span class="code-inline">cp -r /tmp/johnson-skills/skills/* ~/.agents/skills/</span><br>19 个 skill 一次装回，README 里有完整说明。</div>
+        <div class="body"><span class="code-inline">cp -r /tmp/johnson-skills/skills/* ~/.agents/skills/</span><br>23 个 skill 一次装回，README 里有完整说明。</div>
       </div>
     </div>
   </section>
 
   <footer>
     <p><b>Johnson Skills</b> — 个人收藏仓库，只做备份、自研、一键恢复三件事。</p>
-    <p>收藏的 skill 版权归原作者所有，各自目录内保留了上游 LICENSE（如有）。本仓库自研内容以 <a href="https://github.com/szwnba/johnson-skills/blob/main/LICENSE">MIT</a> 开源，如原作者有异议可联系移除。</p>
+    <p>收藏的 skill 与 prompt 版权归原作者所有，各自目录 / 文件内保留了上游 LICENSE 与出处说明（如有）。本仓库自研内容以 <a href="https://github.com/szwnba/johnson-skills/blob/main/LICENSE">MIT</a> 开源，如原作者有异议可联系移除。</p>
   </footer>
 
 </div>
