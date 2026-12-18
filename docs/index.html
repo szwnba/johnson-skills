@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Johnson Skills · AI Skill 收藏库</title>
-<meta name="description" content="Johnson 收藏在用的 AI Skill / MCP / Prompt 个人工具箱：23 个收藏+自研 skill、2 个 prompt（1 自研 + 1 收藏）、1 个 MCP 配方，均标注上游来源，可一键恢复。">
+<meta name="description" content="Johnson 收藏在用的 AI Skill / MCP / Prompt 个人工具箱：24 个收藏+自研 skill、2 个 prompt（1 自研 + 1 收藏）、1 个 MCP 配方，均标注上游来源，可一键恢复。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -211,7 +211,7 @@ footer b{color:var(--ink)}
 
 <nav aria-label="页面导航">
   <div class="wrap">
-    <a href="#skills">Skills <span class="count">×23</span></a>
+    <a href="#skills">Skills <span class="count">×24</span></a>
     <a href="#prompt">Prompt <span class="count">×2</span></a>
     <a href="#mcp">MCP <span class="count">×1</span></a>
     <a href="#install">安装方式</a>
@@ -230,10 +230,10 @@ footer b{color:var(--ink)}
         <div class="row"><span class="key">description:</span><span class="val desc">收藏在用的 AI Skill / MCP / Prompt 个人工具箱。只干三件事：<b>备份、自研、一键恢复</b>。上游删库跑路，不影响我重装。</span></div>
       </div>
       <div class="tally">
-        <div><div class="num"><b>23</b></div><div class="lab">SKILL · 收藏+自研</div></div>
+        <div><div class="num"><b>24</b></div><div class="lab">SKILL · 收藏+自研</div></div>
         <div><div class="num">02</div><div class="lab">PROMPT · 自研+收藏</div></div>
         <div><div class="num">01</div><div class="lab">MCP 配方</div></div>
-        <div><div class="num">10</div><div class="lab">上游来源</div></div>
+        <div><div class="num">11</div><div class="lab">上游来源</div></div>
       </div>
       <div class="fence">---</div>
     </div>
@@ -242,7 +242,7 @@ footer b{color:var(--ink)}
         <div class="bar"><span class="dot"></span>换机器 · 整库恢复</div>
         <div><span class="cmt">$ </span><span class="cmd">git clone https://github.com/szwnba/johnson-skills /tmp/js</span></div>
         <div><span class="cmt">$ </span><span class="cmd">cp -r /tmp/js/skills/* ~/.agents/skills/</span></div>
-        <div><span class="ok">✓ 23 个 skill 一次装回</span></div>
+        <div><span class="ok">✓ 24 个 skill 一次装回</span></div>
       </div>
       <p class="hero-note">每个 skill 都遵循 <a href="https://agentskills.io">Agent Skills</a> 开放标准，40+ Agent 通用。卡片右上角的「复制安装链接」可以直接丢给你的 Agent 说：帮我装这个。</p>
     </div>
@@ -251,7 +251,7 @@ footer b{color:var(--ink)}
   <!-- ── Skills ── -->
   <section id="skills" aria-labelledby="skills-h">
     <div class="sec-head">
-      <h2 id="skills-h">📦 Skills <span class="sub">按来源编目：20 个上游收藏 + 3 个自研工作流</span></h2>
+      <h2 id="skills-h">📦 Skills <span class="sub">按来源编目：21 个上游收藏 + 3 个自研工作流</span></h2>
     </div>
 
     <div class="group">
@@ -407,9 +407,20 @@ footer b{color:var(--ink)}
       <div class="group-head"><a class="src" href="https://github.com/elvarofficial/teardown">elvarofficial/teardown</a><span class="n">×1</span></div>
       <div class="grid">
         <article class="card">
-          <div class="top"><span class="glyph">⚙️</span><h3><a href="https://github.com/szwnba/johnson-skills/tree/main/skills/teardown">teardown</a></h3></div>
+          <div class="top"><span class="glyph">🧬</span><h3><a href="https://github.com/szwnba/johnson-skills/tree/main/skills/teardown">teardown</a></h3></div>
           <p>把任意机器变成可拆解的 3D 模拟器（单页离线 HTML）：发动机 / 起落架 / 仿生兽，真实参数驱动 + 实时数据面板，还能逐帧录成 60fps 视频配程序化音效。</p>
           <div class="foot"><span class="chip lic">MIT</span><button class="copy" data-copy="https://github.com/szwnba/johnson-skills/tree/main/skills/teardown">复制安装链接</button></div>
+        </article>
+      </div>
+    </div>
+
+    <div class="group">
+      <div class="group-head"><a class="src" href="https://github.com/alchaincyf/darwin-skill">alchaincyf/darwin-skill</a><span class="n">×1</span></div>
+      <div class="grid">
+        <article class="card">
+          <div class="top"><span class="glyph">🧬</span><h3><a href="https://github.com/szwnba/johnson-skills/tree/main/skills/darwin-skill">darwin-skill</a></h3></div>
+          <p>Darwin Skill 2.0 自主 skill 优化器：9 维 rubric 评分 + git 棘轮爬山 + 独立 judge 子 agent 盲评 + test prompts 实测验证 + 成果卡片，只保留改进、遇退步自动回滚。</p>
+          <div class="foot"><span class="chip lic">MIT</span><button class="copy" data-copy="https://github.com/szwnba/johnson-skills/tree/main/skills/darwin-skill">复制安装链接</button></div>
         </article>
       </div>
     </div>
